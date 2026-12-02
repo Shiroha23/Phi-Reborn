@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"IPI",
+		"I I",
+		" I "
+	],
+	"key": {
+		"I": { "tag": "c:ingots/iron" },
+		"P": { "tag": "c:ingots/psimetal" }
+	},
+	"result": {
+		"id": "phi:cad_holder"
+	}
+}

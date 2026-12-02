@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": [
+		{ "item": "psi:programmer" }
+	],
+	"result": {
+		"id": "phi:spell_display"
+	}
+}

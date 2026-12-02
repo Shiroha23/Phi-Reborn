@@ -1,0 +1,11 @@
+{
+  "main": "phi:trick_psion_wave",
+  "pieces": [
+    "phi:trick_psi_transfer",
+    "phi:trick_move_spirit",
+    "phi:trick_focus_spirit",
+    "phi:trick_defocus_spirit",
+    "phi:selector_nearby_spirits",
+    "phi:selector_summoned_spirits"
+  ]
+}

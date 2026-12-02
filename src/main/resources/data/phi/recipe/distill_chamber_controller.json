@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"IHI",
+		"EGE",
+		"EWE"
+	],
+	"key": {
+		"I": { "tag": "c:ingots/iron" },
+		"G": { "tag": "c:gems/psigem" },
+		"E": { "item": "phi:psionic_dust" },
+		"H": { "item": "minecraft:hopper" },
+		"W": { "item": "phi:distill_chamber_wall" }
+	},
+	"result": {
+		"id": "phi:distill_chamber_controller"
+	}
+}

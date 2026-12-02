@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"IPI",
+		"IRI",
+		"III"
+	],
+	"key": {
+		"I": { "tag": "c:ingots/iron" },
+		"P": { "tag": "c:ingots/psimetal" },
+		"R": { "item": "psi:spell_drive" }
+	},
+	"result": {
+		"id": "phi:spell_storage"
+	}
+}

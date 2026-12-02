@@ -1,0 +1,22 @@
+{
+  "main": "phi:constant_text",
+  "pieces": [
+    "phi:selector_spell_name",
+    "phi:selector_caster_speech",
+    "phi:selector_nearby_speech",
+    "phi:operator_as_text",
+    "phi:operator_text_length",
+    "phi:operator_append_text",
+    "phi:operator_character_code_at",
+    "phi:operator_character_from_code",
+    "phi:operator_lower_case",
+    "phi:operator_upper_case",
+    "phi:operator_split_text",
+    "phi:operator_split_text_at",
+    "phi:operator_number_from_text",
+    "phi:operator_select_text",
+    "phi:constant_character_code",
+    "phi:constant_formatting_code",
+    "phi:constant_line_break"
+  ]
+}

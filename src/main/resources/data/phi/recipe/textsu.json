@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"IPI",
+		"IGI",
+		"III"
+	],
+	"key": {
+		"I": { "tag": "c:ingots/iron" },
+		"P": { "tag": "c:ingots/psimetal" },
+		"G": { "tag": "c:storage_blocks/gold" }
+	},
+	"result": {
+		"id": "phi:textsu"
+	}
+}

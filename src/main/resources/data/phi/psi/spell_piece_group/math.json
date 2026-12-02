@@ -1,0 +1,17 @@
+{
+  "main": "phi:operator_to_degrees",
+  "pieces": [
+    "phi:operator_to_radians",
+    "phi:operator_multiply_accumulate",
+    "phi:operator_difference",
+    "phi:operator_div_mod",
+    "phi:operator_signum_positive_zero",
+    "phi:operator_signum_negative_zero",
+    "phi:operator_extract_digit",
+    "phi:operator_vector_component_wise_multiply",
+    "phi:operator_nearest_axial_vector",
+    "phi:operator_round_vector",
+    "phi:operator_truncate_vector",
+    "phi:operator_clamp_vector"
+  ]
+}

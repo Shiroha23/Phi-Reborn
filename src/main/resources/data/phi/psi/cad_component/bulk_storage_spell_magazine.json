@@ -1,0 +1,8 @@
+{
+  "type": "socket",
+  "stats": {
+    "bandwidth": 9,
+    "saved_vectors": 15,
+    "sockets": 3
+  }
+}

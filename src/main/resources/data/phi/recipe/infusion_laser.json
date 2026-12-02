@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"EME",
+		"EGE",
+		"IEI"
+	],
+	"key": {
+		"I": { "tag": "c:ingots/iron" },
+		"G": { "tag": "c:gems/psigem" },
+		"M": { "tag": "c:ingots/psimetal" },
+		"E": { "tag": "c:ingots/ebony_psimetal" }
+	},
+	"result": {
+		"id": "phi:infusion_laser"
+	}
+}

@@ -1,0 +1,38 @@
+package io.github.shiroha23.phi.spell.selector;
+
+import net.minecraft.world.entity.player.Player;
+import net.neoforged.neoforge.event.ServerChatEvent;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import vazkii.psi.api.spell.Spell;
+import vazkii.psi.api.spell.SpellContext;
+import vazkii.psi.api.spell.SpellRuntimeException;
+import vazkii.psi.api.spell.piece.PieceSelector;
+
+import java.util.WeakHashMap;
+
+@EventBusSubscriber
+public class CasterSpeechSelector extends PieceSelector {
+	
+	private static WeakHashMap<Player, String> lastSaid = new WeakHashMap<>();
+	
+	public CasterSpeechSelector(Spell spell) {
+		super(spell);
+	}
+	
+	@Override
+	public Object execute(SpellContext context) throws SpellRuntimeException {
+		return lastSaid.getOrDefault(context.caster, "");
+	}
+	
+	@Override
+	public Class<?> getEvaluationType() {
+		return String.class;
+	}
+	
+	@SubscribeEvent
+	public static void speech(ServerChatEvent event) {
+		lastSaid.put(event.getPlayer(), event.getRawText());
+	}
+	
+}

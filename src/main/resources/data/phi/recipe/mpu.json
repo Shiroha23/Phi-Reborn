@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"RPR",
+		"ECI",
+		"EBI"
+	],
+	"key": {
+		"R": { "tag": "c:ingots/iron" },
+		"E": { "tag": "c:ingots/ebony_psimetal" },
+		"I": { "tag": "c:ingots/ivory_psimetal" },
+		"P": { "item": "psi:programmer" },
+		"C": { "item": "psi:cad_core_hyperclocked" },
+		"B": { "item": "psi:cad_battery_ultradense" }
+	},
+	"result": {
+		"id": "phi:mpu"
+	}
+}

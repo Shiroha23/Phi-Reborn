@@ -1,0 +1,13 @@
+{
+	"type": "psi:trick_crafting",
+	"input": {
+		"item": "minecraft:netherite_scrap"
+	},
+	"output": {
+		"id": "phi:psionized_netherite_plate"
+	},
+	"cad": {
+		"id": "psi:cad_assembly_psimetal"
+	},
+	"piece": "psi:trick_greater_infusion"
+}

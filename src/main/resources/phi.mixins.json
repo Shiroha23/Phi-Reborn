@@ -1,0 +1,24 @@
+{
+	"required": true,
+	"package": "io.github.shiroha23.phi.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"CasterEnergySelectorMixin",
+		"CompiledSpellMixin",
+		"DelayedSpellHandlerAccessor",
+		"PlayerDataMixin",
+		"SpellCompilerMixin",
+		"SpellGridMixin",
+		"SpellPieceMixin",
+		"SuccessCounterSelectorMixin"
+	],
+	"client": [
+		"client.ProgrammerGuiMixin",
+		"client.SpellPieceRendererAccessor",
+		"client.SpellPieceRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"minVersion": "0.8.5"
+}

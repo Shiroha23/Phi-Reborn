@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"IPI",
+		"ILI",
+		"III"
+	],
+	"key": {
+		"I": { "tag": "c:ingots/iron" },
+		"P": { "tag": "c:ingots/psimetal" },
+		"L": { "item": "minecraft:redstone_lamp" }
+	},
+	"result": {
+		"id": "phi:text_display"
+	}
+}

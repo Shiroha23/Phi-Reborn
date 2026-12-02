@@ -1,0 +1,9 @@
+{
+  "main": "phi:trick_shadow",
+  "pieces": [
+    "phi:trick_shadow_sequence",
+    "phi:trick_conjure_marker",
+    "phi:trick_move_marker",
+    "phi:selector_nearby_markers"
+  ]
+}

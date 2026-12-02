@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"IEI",
+		"EME",
+		"IEI"
+	],
+	"key": {
+		"I": { "tag": "c:ingots/iron" },
+		"M": { "tag": "c:ingots/psimetal" },
+		"E": { "item": "phi:psionic_dust" }
+	},
+	"result": {
+		"id": "phi:distill_chamber_wall"
+	}
+}

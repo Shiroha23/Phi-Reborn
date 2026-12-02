@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"IGI",
+		"IMI",
+		"IPI"
+	],
+	"key": {
+		"I": { "tag": "c:ingots/iron" },
+		"G": { "tag": "c:gems/psigem" },
+		"M": { "tag": "c:ingots/psimetal" },
+		"P": { "item": "minecraft:piston" }
+	},
+	"result": {
+		"id": "phi:psimetal_crusher"
+	}
+}

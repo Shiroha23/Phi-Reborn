@@ -1,0 +1,7 @@
+{
+  "main": "phi:trick_place_dropped_block",
+  "pieces": [
+    "phi:operator_precise_raycast",
+    "phi:operator_offset_raycast"
+  ]
+}

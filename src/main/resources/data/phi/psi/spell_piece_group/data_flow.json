@@ -1,0 +1,28 @@
+{
+  "main": "phi:trick_early_evaluate",
+  "pieces": [
+    "phi:trick_reevaluate",
+    "phi:trick_save_vector_component",
+    "phi:trick_write_vector_storage",
+    "phi:trick_write_text_storage",
+    "phi:trick_write_text_display",
+    "phi:trick_set_comparator_output",
+    "phi:trick_set_time",
+    "phi:selector_saved_vector_component",
+    "phi:selector_read_vector_storage",
+    "phi:selector_read_text_storage",
+    "phi:operator_defaulted_vector_construct",
+    "phi:operator_split_vector",
+    "phi:operator_replace_vector_component",
+    "phi:operator_hash",
+    "phi:operator_error_catcher",
+    "phi:operator_propagate_error",
+    "phi:operator_error_status",
+    "phi:connector_clockwise",
+    "phi:connector_counterclockwise",
+    "phi:connector_bidirectional",
+    "phi:connector_in_out",
+    "phi:connector_bridge",
+    "phi:constant_vector"
+  ]
+}

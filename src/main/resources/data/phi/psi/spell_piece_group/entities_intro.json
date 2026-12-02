@@ -1,0 +1,11 @@
+{
+  "main": "phi:selector_nearby_burning",
+  "pieces": [
+    "phi:operator_focused_block",
+    "phi:operator_focused_block_face",
+    "phi:operator_entity_sneak_status",
+    "phi:operator_entity_name",
+    "phi:operator_entity_eye_position",
+    "phi:operator_entity_foot_position"
+  ]
+}

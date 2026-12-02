@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"IM",
+		"IS",
+		"MM"
+	],
+	"key": {
+		"I": { "tag": "c:ingots/iron" },
+		"M": { "tag": "c:ingots/psimetal" },
+		"S": { "item": "psi:cad_socket_huge" }
+	},
+	"result": {
+		"id": "phi:huge_spell_magazine"
+	}
+}

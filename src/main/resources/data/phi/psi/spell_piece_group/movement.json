@@ -1,0 +1,12 @@
+{
+  "main": "phi:trick_caster_blink",
+  "pieces": [
+    "phi:trick_swap_blink",
+    "phi:trick_swap_blink_position",
+    "phi:trick_blink_eidos_reversal",
+    "phi:trick_acceleration",
+    "phi:trick_mass_acceleration",
+    "phi:trick_acceleration_towards_point",
+    "phi:trick_elastic_anchor"
+  ]
+}

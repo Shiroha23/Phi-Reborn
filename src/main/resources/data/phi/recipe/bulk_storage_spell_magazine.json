@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern": [
+		"IS",
+		"IG",
+		"MM"
+	],
+	"key": {
+		"I": { "tag": "c:ingots/iron" },
+		"M": { "tag": "c:ingots/psimetal" },
+		"G": { "tag": "c:storage_blocks/gold" },
+		"S": { "item": "psi:cad_socket_huge" }
+	},
+	"result": {
+		"id": "phi:bulk_storage_spell_magazine"
+	}
+}
