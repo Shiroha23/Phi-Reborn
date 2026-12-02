@@ -18,12 +18,16 @@ base {
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 repositories {
-    // Patchouli
+    // Patchouli, JEI
     maven {
         url = 'https://maven.blamejared.com/'
-        content { includeGroup 'vazkii.patchouli' }
+        content {
+            includeGroup 'vazkii.patchouli'
+            includeGroup 'mezz.jei'
+            includeGroup 'net.mezzdev.config'
+        }
     }
-    // Psi
+    // Psi, Jade
     exclusiveContent {
         forRepository { maven { url = 'https://api.modrinth.com/maven' } }
         filter { includeGroup 'maven.modrinth' }
@@ -104,6 +108,10 @@ dependencies {
     // Psi 1.21.1-110 is only published on Modrinth's maven (BlameJared's maven stops at 109)
     implementation "maven.modrinth:psi:${psi_version}"
     localRuntime "vazkii.patchouli:Patchouli:${patchouli_version}"
+
+    // Runtime convenience only
+    localRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
+    localRuntime "maven.modrinth:jade:${jade_version}"
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
