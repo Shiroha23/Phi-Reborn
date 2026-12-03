@@ -15,6 +15,15 @@ import vazkii.psi.api.PsiAPI;
 import vazkii.psi.api.cad.CADComponentLookup;
 import vazkii.psi.api.cad.EnumCADComponent;
 
+import com.google.gson.JsonObject;
+import com.google.gson.JsonParser;
+
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.List;
+
 /**
  * Load checks for registries and data. Run with {@code gradlew runGameTestServer}.
  */
@@ -79,6 +88,36 @@ public class LoadGameTests {
 		}
 		helper.assertTrue(DelayedSpellHandlerAccessor.phi$getContexts() != null, "Delayed spell contexts not accessible");
 		helper.succeed();
+	}
+
+	/** Every item, block, entity and spell piece Phi registers has a name in each language file. */
+	@GameTest(template = template)
+	public static void namesTranslated(GameTestHelper helper) {
+		List<String> keys = new ArrayList<>();
+		BuiltInRegistries.ITEM.entrySet().stream().filter(e -> e.getKey().location().getNamespace().equals(Phi.modId))
+				.forEach(e -> keys.add(e.getValue().getDescriptionId()));
+		BuiltInRegistries.BLOCK.entrySet().stream().filter(e -> e.getKey().location().getNamespace().equals(Phi.modId))
+				.forEach(e -> keys.add(e.getValue().getDescriptionId()));
+		BuiltInRegistries.ENTITY_TYPE.entrySet().stream().filter(e -> e.getKey().location().getNamespace().equals(Phi.modId))
+				.forEach(e -> keys.add(e.getValue().getDescriptionId()));
+		PsiAPI.SPELL_PIECE_REGISTRY.keySet().stream().filter(id -> id.getNamespace().equals(Phi.modId))
+				.forEach(id -> keys.add(id.getNamespace() + ".spellpiece." + id.getPath()));
+		for (String lang : new String[] { "en_us", "zh_cn" }) {
+			JsonObject json = readLang(lang);
+			List<String> missing = keys.stream().filter(key -> !json.has(key)).toList();
+			helper.assertTrue(missing.isEmpty(), lang + " has no name for " + missing);
+		}
+		helper.succeed();
+	}
+
+	private static JsonObject readLang(String lang) {
+		String path = "/assets/" + Phi.modId + "/lang/" + lang + ".json";
+		try (InputStream in = Phi.class.getResourceAsStream(path)) {
+			if (in == null) throw new GameTestAssertException("Missing " + path);
+			return JsonParser.parseReader(new InputStreamReader(in, StandardCharsets.UTF_8)).getAsJsonObject();
+		} catch (java.io.IOException e) {
+			throw new GameTestAssertException("Could not read " + path + ": " + e);
+		}
 	}
 
 }
