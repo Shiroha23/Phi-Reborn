@@ -15,7 +15,7 @@
 - Psi pieces: `spell/ModPieces` (registry `PsiAPI.SPELL_PIECE_REGISTRY_TYPE_KEY`); groups are datapack JSON in `data/phi/psi/spell_piece_group`. CAD component stats: `data/phi/psi/cad_component`. Psi events: `PsiEvents.register`, not the NeoForge bus.
 - Psi 110 has no add-on hooks for piece rendering or tooltips: `mixin/client/SpellPieceRendererMixin` dispatches to the renderers in `client/piece`. Keep client-only code in client classes (NeoForge no longer strips `@OnlyIn`).
 - Data component values must be immutable (e.g. `ItemContainerContents`, not `ItemStack`).
-- zh_cn uses Psi's terms: 启动式:/运算符:/选择符: (ASCII colon), 施术者, 术式, Psi能量, 矢量. No spaces between CJK and Latin text.
+- zh_cn uses Psi's terms: 启动式:/运算符:/选择符: (ASCII colon), 施术者, 术式, Psi能量, 矢量. No spaces between CJK and Latin text in lang files; Chinese docs (README.zh-CN.md, release notes) do put a space between them.
 
 ## Releases
 - Bump `mod_version`, write `docs/release-notes/v<version>.md` (English, then Chinese), commit, push `main`, then push tag `v<version>`.
