@@ -294,5 +294,12 @@
 
 	"phi.program_transfer.write": "§c写入术式容器",
 	"phi.program_transfer.read": "§9从术式容器读取",
-	"phi.program_transfer.select_slot": "§a更改选中的槽位"
+	"phi.program_transfer.select_slot": "§a更改选中的槽位",
+
+	"entity.phi.psion_wave": "想子波",
+	"entity.phi.psi_projectile": "Psi能量弹体",
+	"entity.phi.marker": "标记",
+	"entity.phi.spirit": "灵体",
+	"item.phi.mpu.cad": "魔法处理单元CAD",
+	"block.phi.shadow": "暗影"
 }

@@ -294,5 +294,12 @@
 	
 	"phi.program_transfer.write": "\u00a7cWrite To Spell Container",
 	"phi.program_transfer.read": "\u00a79Read From Spell Container",
-	"phi.program_transfer.select_slot": "\u00a7aChange Selected Slot"
+	"phi.program_transfer.select_slot": "\u00a7aChange Selected Slot",
+
+	"entity.phi.psion_wave": "Psion Wave",
+	"entity.phi.psi_projectile": "Psi Projectile",
+	"entity.phi.marker": "Marker",
+	"entity.phi.spirit": "Spirit",
+	"item.phi.mpu.cad": "Magic Processing Unit CAD",
+	"block.phi.shadow": "Shadow"
 }
