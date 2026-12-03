@@ -22,13 +22,6 @@
 - `release.yml` checks tag == mod_version, builds, tests and publishes the jar. A version with `-` becomes a pre-release.
 - CI skips commits that only touch docs (`**.md`, `docs/**`, `LICENSE*`).
 
-## Working rules
-- Ask before pushing, tagging or publishing, unless the user's current message says to.
-- Don't state an unverified cause as fact.
-- Compatibility issues with other mods: test with them temporarily, then commit only the fix and a neutral test. No build options or docs for other mods.
-- Propose a new session for a new, independent task, instead of growing this one.
-- Keep README.md and README.zh-CN.md in sync.
-
 ## Tests
 - `./gradlew runGameTestServer`: GameTests in `src/gametest` (registry/data loading, piece results, items/blocks).
 - `./gradlew runVisualTest`: client harness `client/VisualTestHarness`; writes `run/screenshots/phi_*.png` (6 expected) and logs `[visual test] done`.
